@@ -1,0 +1,18 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#FBF8F2">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PAUSE" android:textColor="#E8603A" android:textStyle="bold" android:letterSpacing=".2" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Keep the good\nhours for you." android:textColor="#172333" android:textSize="38sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="When a chosen app opens, Pause creates a moment of intention before you continue." android:textColor="#687585" android:textSize="16sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:orientation="vertical" android:padding="20dp" android:background="#FFFFFF">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SETUP" android:textStyle="bold" android:textColor="#9B958B" />
+            <Button android:id="@+id/accessibilityButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Enable app blocking" />
+            <Button android:id="@+id/usageButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Allow screen-time insights" />
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:text="Apps to pause" android:textColor="#172333" android:textSize="23sp" android:textStyle="bold" />
+        <CheckBox android:id="@+id/instagram" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Instagram" android:textSize="17sp" />
+        <CheckBox android:id="@+id/youtube" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="YouTube" android:textSize="17sp" />
+        <CheckBox android:id="@+id/tiktok" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TikTok" android:textSize="17sp" />
+        <Button android:id="@+id/saveAppsButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Save boundaries" />
+        <TextView android:id="@+id/statusText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:textAlignment="center" android:textColor="#687585" />
+    </LinearLayout>
+</ScrollView>

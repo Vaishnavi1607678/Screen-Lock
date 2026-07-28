@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Pause</string>
+    <string name="accessibility_description">Pause detects when a selected distracting app opens and shows your chosen lock screen.</string>
+</resources>
